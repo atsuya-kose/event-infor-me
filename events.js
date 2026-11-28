@@ -3,7 +3,7 @@
 // end が null のものは終了日が未確認です。
 // categories: "family"(家族向け) / "gourmet"(グルメ要素あり) / "drink"(お酒系: ビール・日本酒・ワイン・クラフトジン等)
 // free: true=参加無料(ページに無料と書いてあるもの) / false=有料または一部有料 / 未記載=不明(ページに料金の記載なし)
-window.LAST_UPDATED = "2026-11-28";
+window.LAST_UPDATED = "2026-11-29";
 
 window.EVENTS = [
   {"id":"ikebukuro-tamago-fes-2026","title":"卵フェスin東京2026","start":"2026-11-27","end":"2026-11-29","zone":"tokyo","area":"豊島区(池袋)","venue":"サンシャインシティ ワールドインポートマートビル4F 展示ホールA-1","price":"グルメフードフェスエリア入場無料(キャッシュオン)/卵かけごはん食べ放題は1,500円・事前予約制","categories":["family","gourmet"],"summary":"卵かけごはん食べ放題と約25ブースのグルメフードフェス。11/28・29はゲストトークショー予定。10:00〜20:00(29日は18:30閉場)。","url":"https://report.iko-yo.net/articles/33483","source":"いこーよ おでかけレポート","free":true},
