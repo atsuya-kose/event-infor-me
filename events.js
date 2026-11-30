@@ -3,7 +3,7 @@
 // end が null のものは終了日が未確認です。
 // categories: "family"(家族向け) / "gourmet"(グルメ要素あり) / "drink"(お酒系: ビール・日本酒・ワイン・クラフトジン等)
 // free: true=参加無料(ページに無料と書いてあるもの) / false=有料または一部有料 / 未記載=不明(ページに料金の記載なし)
-window.LAST_UPDATED = "2026-11-30";
+window.LAST_UPDATED = "2026-12-01";
 
 window.EVENTS = [
   {"id":"ikebukuro-tamago-fes-2026","title":"卵フェスin東京2026","start":"2026-11-27","end":"2026-11-29","zone":"tokyo","area":"豊島区(池袋)","venue":"サンシャインシティ ワールドインポートマートビル4F 展示ホールA-1","price":"グルメフードフェスエリア入場無料(キャッシュオン)/卵かけごはん食べ放題は1,500円・事前予約制","categories":["family","gourmet"],"summary":"卵かけごはん食べ放題と約25ブースのグルメフードフェス。11/28・29はゲストトークショー予定。10:00〜20:00(29日は18:30閉場)。","url":"https://report.iko-yo.net/articles/33483","source":"いこーよ おでかけレポート","free":true},
@@ -115,4 +115,5 @@ window.EVENTS = [
   {"id":"skipcity-anpanman-screening-2026","title":"それいけ!アンパンマン パンタンと約束の星 特別上映","start":"2026-12-19","end":"2026-12-19","zone":"kanto","area":"埼玉県川口市","venue":"SKIPシティ 彩の国ビジュアルプラザ 映像ホール","price":"前売 大人1,000円・子ども(2歳以上)700円・完売で当日券なし","categories":["family"],"summary":"音量を下げ照明を明るくした子ども向け上映(11:00〜、62分)。手拍子パートあり。","url":"https://report.iko-yo.net/articles/35807","source":"いこーよ おでかけレポート","free":false},
   {"id":"ballpark-xmas-kannai-2026","title":"BALLPARK Xmas YOKOHAMA KANNAI 2026","start":"2026-11-20","end":"2026-12-25","zone":"kanto","area":"神奈川県横浜市","venue":"横浜公園ほか(関内)","price":"記載なし(公式で確認)","categories":["family"],"summary":"横浜公園を中心にクリスマスマーケットとキャラクターグリーティング。パウ・パトロールコーナー11/30〜12/6、ムーミンのグリーティング12/20など。","url":"https://report.iko-yo.net/articles/35807","source":"いこーよ おでかけレポート"},
   {"id":"keyaki-gmo-illumi-2026","title":"GMOウインターイルミネーション in けやきひろば〜If Snow〜","start":"2026-11-07","end":"2027-01-24","zone":"kanto","area":"埼玉県さいたま市","venue":"さいたま新都心 けやきひろば","price":"記載なし(公式で確認)","categories":["family"],"summary":"雪をテーマに約20万球のLEDが約150本のけやきを彩る。17:00〜24:00。","url":"https://report.iko-yo.net/articles/35807","source":"いこーよ おでかけレポート"},
+  {"id":"shinbashi-nihonshu-hitomeguri-2026","title":"にほんしゅ ひと巡り ―新橋 2026―","start":"2026-12-12","end":"2026-12-13","zone":"tokyo","area":"港区(新橋)","venue":"MEETING SPACE AP新橋 3階","price":"5,000円(日本酒チケット16枚・おつまみチケット3枚・オリジナルお猪口付き。申込ページあり・各部200名の入替制)","categories":["drink","gourmet"],"free":false,"summary":"全国18の酒蔵の日本酒を飲み比べる体験型イベント。12/12は12〜14時・16〜18時、12/13は11〜13時・14:30〜16:30。おつまみ付き。","url":"https://www.bcnretail.com/market/detail/20261001_665107.html","source":"BCN+R"},
 ];
