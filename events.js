@@ -3,7 +3,7 @@
 // end が null のものは終了日が未確認です。
 // categories: "family"(家族向け) / "gourmet"(グルメ要素あり) / "drink"(お酒系: ビール・日本酒・ワイン・クラフトジン等)
 // free: true=参加無料(ページに無料と書いてあるもの) / false=有料または一部有料 / 未記載=不明(ページに料金の記載なし)
-window.LAST_UPDATED = "2026-12-03";
+window.LAST_UPDATED = "2026-12-04";
 
 window.EVENTS = [
   {"id":"ikebukuro-tamago-fes-2026","title":"卵フェスin東京2026","start":"2026-11-27","end":"2026-11-29","zone":"tokyo","area":"豊島区(池袋)","venue":"サンシャインシティ ワールドインポートマートビル4F 展示ホールA-1","price":"グルメフードフェスエリア入場無料(キャッシュオン)/卵かけごはん食べ放題は1,500円・事前予約制","categories":["family","gourmet"],"summary":"卵かけごはん食べ放題と約25ブースのグルメフードフェス。11/28・29はゲストトークショー予定。10:00〜20:00(29日は18:30閉場)。","url":"https://report.iko-yo.net/articles/33483","source":"いこーよ おでかけレポート","free":true},
@@ -122,4 +122,9 @@ window.EVENTS = [
   {"id":"march-ecute-kanda-illumi-2026","title":"マーチエキュート神田万世橋 ウィンターイルミネーション","start":"2026-11-30","end":"2027-01-31","zone":"tokyo","area":"千代田区","venue":"マーチエキュート神田万世橋","price":"記載なし(公式で確認)","categories":["family"],"summary":"神田万世橋の冬のイルミネーション。","url":"https://www.enjoytokyo.jp/event/list/its18/9/","source":"ENJOY TOKYO"},
   {"id":"kanaeru-nihonbashi-2026","title":"カナエルNIHONBASHI 26-27","start":"2026-12-28","end":"2027-02-14","zone":"tokyo","area":"中央区","venue":"コレド室町1・2、福徳の森、COREDO室町テラス","price":"記載なし(公式で確認)","categories":["drink"],"summary":"日本橋の開運をテーマにしたイベント(ENJOY TOKYOの日本酒カテゴリに掲載)。","url":"https://www.enjoytokyo.jp/event/list/pref13/cat011702/","source":"ENJOY TOKYO"},
   {"id":"inokashira-hao-ten-2026","title":"ハオ展2026〜編&織 作品展示会〜","start":"2026-12-08","end":"2026-12-13","zone":"local","area":"武蔵野市(吉祥寺)","venue":"井の頭公園","price":"記載なし(公式で確認)","categories":["family"],"summary":"編み物・織物の作品展示会。","url":"https://www.enjoytokyo.jp/event/list/area1333/its18/","source":"ENJOY TOKYO"},
+  {"id":"kichijoji-mitaka-xmas-market-2026","title":"吉祥寺・三鷹 クリスマスマーケット","start":"2026-12-13","end":"2026-12-13","zone":"local","area":"武蔵野市(吉祥寺・三鷹)","venue":"STAYFUL LIFE STORE(武蔵野市中町1-37-5)","price":"入場無料","categories":["family"],"summary":"10:00〜19:00。お子さま連れ歓迎。店内が混み合うためベビーカーでの来店は控えるよう案内あり。","url":"https://iko-yo.net/events/616742","source":"いこーよ","free":true},
+  {"id":"setagaya-daitaminami-onigiri-2026","title":"代田南児童館「今日のお昼はおにぎりを食べよう」","start":"2026-12-26","end":"2026-12-26","zone":"local","area":"世田谷区(代田)","venue":"代田南児童館","price":"無料・申込不要(当日直接来場)","categories":["family","gourmet"],"summary":"12:00〜13:00。小学1年生〜中高生世代対象。材料がなくなり次第終了。","url":"https://www.city.setagaya.lg.jp/03069/37166.html","source":"世田谷区公式","free":true},
+  {"id":"setagaya-kamikitazawa-xmas-2026","title":"上北沢児童館「クリスマス会をやっちゃおう!」","start":"2026-12-16","end":"2026-12-16","zone":"local","area":"世田谷区(上北沢)","venue":"上北沢児童館","price":"記載なし(公式で確認)・要事前申込","categories":["family"],"summary":"10:30〜11:30。1〜3歳の親子20組程度。電話で事前申込(受付中)。","url":"https://www.city.setagaya.lg.jp/03083/37207.html","source":"世田谷区公式"},
+  {"id":"setagaya-soshigaya-futago-xmas-2026","title":"祖師谷児童館 ふたごちゃんひろば「おりがみでクリスマスリースづくり」","start":"2026-12-19","end":"2026-12-19","zone":"local","area":"世田谷区(祖師谷)","venue":"祖師谷児童館","price":"記載なし(公式で確認)・要事前申込","categories":["family"],"summary":"10:30〜11:30。就学前の多胎児親子対象(プレママ・パパも可)。12/12 10時から電話・窓口で受付。","url":"https://www.city.setagaya.lg.jp/03080/37062.html","source":"世田谷区公式"},
+  {"id":"suginami-zenpukuji-plaza-xmas-concert-2026","title":"子ども・子育てプラザ善福寺 クリスマスコンサート","start":"2026-12-20","end":"2026-12-20","zone":"local","area":"杉並区(善福寺)","venue":"子ども・子育てプラザ善福寺","price":"記載なし(公式で確認)・要事前申込","categories":["family"],"summary":"10:30〜11:30。乳幼児親子・妊娠中の方(60組程度)。12/19正午まで申込受付。","url":"https://www.city.suginami.tokyo.jp/documents/3541/25zenpukuji2612.pdf","source":"杉並区公式(広報PDF)"},
 ];
