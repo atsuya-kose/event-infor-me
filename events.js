@@ -3,7 +3,7 @@
 // end が null のものは終了日が未確認です。
 // categories: "family"(家族向け) / "gourmet"(グルメ要素あり) / "drink"(お酒系: ビール・日本酒・ワイン・クラフトジン等)
 // free: true=参加無料(ページに無料と書いてあるもの) / false=有料または一部有料 / 未記載=不明(ページに料金の記載なし)
-window.LAST_UPDATED = "2026-12-13";
+window.LAST_UPDATED = "2026-12-14";
 
 window.EVENTS = [
   {"id":"marunouchi-harrypotter-2026","title":"MARUNOUCHI BRIGHT HOLIDAY「ハリー・ポッター」丸の内を彩る魔法の雪","start":"2026-11-12","end":"2026-12-25","zone":"tokyo","area":"千代田区(丸の内)","venue":"丸ビル・丸の内オアゾ・新丸ビル・丸の内ブリックスクエア","price":"記載なし(公式で確認)","categories":["family"],"summary":"丸ビルのツリーなど「ハリー・ポッター」の世界観の演出、イルミネーションとクリスマスマーケット(一部コンテンツを除く)。","url":"https://www.enjoytokyo.jp/event/list/area1333/its18/","source":"ENJOY TOKYO"},
@@ -160,4 +160,7 @@ window.EVENTS = [
   {"id":"tokyo-dezome-ariake-2027","title":"令和9年 東京消防出初式(有明ガーデン展示会場)","start":"2027-01-06","end":"2027-01-06","zone":"tokyo","area":"江東区","venue":"有明ガーデン(展示会場)","price":"入場料の記載なし(展示会場は誰でも入場可・受付不要)","categories":["family"],"summary":"展示会場(10:00〜15:00)で消防車両展示、VR防災体験、起震車、新春コンサート、スタンプラリー。式典会場は抽選当選者のみ。","url":"https://www.tfd.metro.tokyo.lg.jp/inf/dezome/index.html","source":"東京消防庁"},
   {"id":"oji-kitsune-gyoretsu-2026","title":"王子 狐の行列","start":"2026-12-31","end":"2027-01-01","zone":"tokyo","area":"北区","venue":"装束稲荷神社〜王子稲荷神社(王子駅周辺)","price":"沿道見学は無料(行列への参加は事前申込)","categories":["family"],"summary":"約300人が装束と狐面で提灯を持ち歩く大晦日の行事。","url":"https://www.gotokyo.org/jp/spot/ev107/index.html","source":"GO TOKYO / Matcha","free":true},
   {"id":"torikoshi-tondoyaki-2027","title":"鳥越神社 とんど焼き","start":"2027-01-08","end":"2027-01-08","zone":"tokyo","area":"台東区","venue":"鳥越神社境内","price":"記載なし(公式で確認)","categories":["family"],"summary":"正月飾りを焼く新年の行事。13:00〜14:00。","url":"https://www.walkerplus.com/event/ar0313e582274/","source":"ウォーカープラス"},
+  {"id":"suginami-plaza-shimotakaido-xmas-2026","title":"プラザしもたか クリスマス会","start":"2026-12-16","end":"2026-12-16","zone":"local","area":"杉並区(下高井戸)","venue":"子ども・子育てプラザ下高井戸","price":"記載なし(公式で確認)・要事前申込","categories":["family"],"summary":"10:45〜11:30。乳幼児親子25組。12/1から受付(先着・定員に達し次第終了の可能性あり)。","url":"https://www.city.suginami.tokyo.jp/documents/3542/26purazashimotakaido2612.pdf","source":"杉並区公式(広報PDF)"},
+  {"id":"suginami-plaza-shimotakaido-ehon-live-2026","title":"子ども・子育てプラザ下高井戸 絵本ライブ","start":"2026-12-16","end":"2026-12-16","zone":"local","area":"杉並区(下高井戸)","venue":"子ども・子育てプラザ下高井戸","price":"記載なし(公式で確認)","categories":["family"],"summary":"15:00〜15:30。乳幼児親子・小学生が対象。申込の記載なし。","url":"https://www.city.suginami.tokyo.jp/documents/3542/26purazashimotakaido2612.pdf","source":"杉並区公式(広報PDF)"},
+  {"id":"meguro-higashine-xmas-2026","title":"東根住区センター児童館 乳幼児のつどい「クリスマス会」","start":"2026-12-19","end":"2026-12-19","zone":"tokyo","area":"目黒区","venue":"東根住区センター児童館 地下1階レクリエーションホール","price":"記載なし(公式で確認)・要事前申込","categories":["family"],"summary":"10:30〜11:10。0〜5歳児と保護者25組。12/1から電話または3階受付で先着受付。","url":"https://www.city.meguro.tokyo.jp/houkago/event/higasine-tudoi261219.html","source":"目黒区公式"},
 ];
